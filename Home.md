@@ -1,0 +1,120 @@
+欢迎参与翻译志愿者计划，一边学编程、一边练英文、还能帮到人、何乐而不为。
+
+## 翻译规范：
+1、简单词汇、原样输出，例如：freecodecamp、web、true、false
+
+2、复杂词汇、重点翻译，例如：portfolio、palindrome
+
+3、中文与英文、中文与数字间须用空格隔开（参考[盘古](https://github.com/vinta/pangu.js)）
+
+4、中英文各自选择对应的标点符号（如括号内中英文混用，应用中文括号）
+
+5、简洁短小、避免冗长，例如：
+
+我们的算法挑战将会教会你用程序员的方式去思考问题（冗长）
+
+我们的算法挑战教你用程序员的思维去思考问题（简洁）
+
+6、语句通顺、阅读顺畅，例如：
+
+回文就是一个字符串正反读起来一模一样，如果字符串忽略标点符号、大小写和空格的话（绕口）
+
+如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文（流畅）
+
+## 翻译流程
+1、fork 
+
+2、clone
+
+3、translate
+
+4、commit
+
+5、push
+
+6、pull request
+
+提示：如果你对翻译流程不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+
+## 翻译示例
+1、只翻译 description 和 tests。
+
+2、title 和 files 中的注释部分无需翻译。
+```
+"title": "Say Hello to HTML Elements",
+"description": [
+  "欢迎来到 FreeCodeCamp 的第一个编码挑战: HTML",
+  "整个课程的设计围绕两个原则：所见即所得、循序渐进。",
+  "界面简洁直观，左边是课程区、中间是编辑区和控制台、右边是显示区。",
+  "HTML是英文Hyper Text Markup Language(超文本标记语言)的缩写。",
+  "你看到<code>&#60;h1&#62;Hello&#60;/h1&#62;</code>了吗? ",
+  "<code>h1</code>就是一个HTML<code>元素</code>，<code>h1</code>是<code>header1</code>的简写，意思是一级标题。",
+  "大部分元素都有一个<code>开始标记</code>和一个<code>结束标记</code>。",
+  "开始标记像这样：<code>&#60;h1&#62;</code>",
+  "结束标记像这样：<code>&#60;/h1&#62;</code>",
+  "开始标记和结束标记的唯一区别就是结束标记多了一个<code>/</code>。",
+  "每个挑战都有测试，当你写完代码后可以点击<code>Run tests</code>，如果代码通过测试，将会弹出成功窗口，你就可以提交你的代码并顺利进入下一个挑战。",
+  "如果你点击<code>Run tests</code>后没反应，说明测试没通过，用鼠标拖动课程区的滚动条到最下面，可以看到你没有通过测试的详细原因。",
+  "<hr>",
+  "任务：请更改<code>h1</code>标签中的Hello为Hello World，然后点击<code>Run tests</code>。"
+],
+"tests": [
+  {
+    "text": "你的 <code>h1</code> 元素应该包含文本 \"Hello World\".",
+    "testString": "assert.isTrue((/hello(\\s)+world/gi).test($('h1').text()), '你的 <code>h1</code> 元素应该包含文本 \"Hello World\".');"
+  }
+]
+```
+
+## 翻译手册
+领取原则：请先仔细阅读对应章节的 json 文件，根据自己的兴趣和能力酌情领取。
+
+如何领取：点击右上角的 Edit 来更改 Wiki，在英雄榜中按照 MarkDown 的格式签上你的大名。
+
+进度更新：任务分解很重要，坚持每天翻译一部分，Pull request 后记得在英雄榜中更新你的进度。
+
+## 英雄榜
+| 课程             | 章节          |  翻译        | 进度          |
+| :------------- | :------------- | :------------- | :------------- |
+| 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/basic-html-and-html5.json)| [huluoyang](https://github.com/huluoyang)| 30% |
+| 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/basic-css.json)| [huluoyang](https://github.com/huluoyang)| 0% |
+| 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/applied-visual-design.json)| | 0% |
+| 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/applied-accessibility.json)| | 0% |
+| 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-principles.json)| | 0% |
+| 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-flexbox.json)| | 0% |
+| 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-grid.json)| | 0% |
+| 响应式网页设计|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-projects.json)| | 0% |
+| 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-javascript.json)| | 0% |
+| 算法和数据结构|[es6](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/es6.json)| | 0% |
+| 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/regular-expressions.json)| | 0% |
+| 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/debugging.json)| | 0% |
+| 算法和数据结构|[初级数据结构](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-data-structures.json)| | 0% |
+| 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| | 0% |
+| 算法和数据结构|[面向对象编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/object-oriented-programming.json)| | 0% |
+| 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/functional-programming.json)| | 0% |
+| 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| | 0% |
+| 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)| | 0% |
+| 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/bootstrap.json)| | 0% |
+| 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/jquery.json)| | 0% |
+| 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/sass.json)| | 0% |
+| 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react.json)| | 0% |
+| 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/redux.json)| | 0% |
+| 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react-and-redux.json)| | 0% |
+| 前端库和框架|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| | 0% |
+| 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-with-d3.json)| | 0% |
+| 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/json-apis-and-ajax.json)| | 0% |  |  |
+| 数据可视化|[实战](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-projects.json)| | 0% |
+| API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| | 0% |
+| API和微服务|[Node 和 Express](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/basic-node-and-express.json)| | 0% |
+| API和微服务|[Mongodb 和 Mongoose](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/mongodb-and-mongoose.json)| | 0% |
+| API和微服务|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/apis-and-microservices-projects.jsonn)| | 0% |
+| 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/helmetjs.json)| | 0% |
+| 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/testing-with-chai.json)| | 0% |
+| 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| | 0% |
+| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json')| | 0% |
+| 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/algorithms.json)| | 0% |
+| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/data-structures.json)| | 0% |
+| 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/take-home-projects.json)| | 0% |
+| 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/rosetta-code.json)| | 0% |
+| 面试前期准备|[欧拉计划](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/project-euler.json)| | 0% |
+| 面试前期准备|[欧拉计划指南](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/project-euler-guide.md)| | 0% |
