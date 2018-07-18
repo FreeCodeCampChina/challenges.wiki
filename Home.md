@@ -69,7 +69,7 @@
 ## 翻译手册
 领取原则：请先仔细阅读对应章节的 json 文件，根据自己的兴趣和能力酌情领取。
 
-如何领取：点击 [Edit](https://github.com/FreeCodeCampChina/challenges/wiki/Home/_edit) 来更改 Wiki，在英雄榜中按照 MarkDown 的格式签上你的大名。
+如何领取：点击 [我要上英雄榜](https://github.com/FreeCodeCampChina/challenges/wiki/Home/_edit) ，在 Wiki 中找到英雄榜，按照 MarkDown 的格式签上你的大名。
 
 进度更新：任务分解很重要，坚持每天翻译一部分，Pull request 后记得在英雄榜中更新你的进度。
 
