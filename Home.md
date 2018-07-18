@@ -104,9 +104,9 @@
 | 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-with-d3.json)| | 0% |
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/json-apis-and-ajax.json)| | 0% |  |  |
 | 数据可视化|[实战](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-projects.json)| | 0% |
-| API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| | 0% |
-| API和微服务|[Node 和 Express](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/basic-node-and-express.json)| | 0% |
-| API和微服务|[Mongodb 和 Mongoose](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/mongodb-and-mongoose.json)| | 0% |
+| API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| [明明](https://github.com/ifyour)| 0% |
+| API和微服务|[Node 和 Express](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/basic-node-and-express.json)| [明明](https://github.com/ifyour)| 0% |
+| API和微服务|[Mongodb 和 Mongoose](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/mongodb-and-mongoose.json)| [明明](https://github.com/ifyour)| 0% |
 | API和微服务|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/apis-and-microservices-projects.jsonn)| | 0% |
 | 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/helmetjs.json)| | 0% |
 | 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/testing-with-chai.json)| | 0% |
