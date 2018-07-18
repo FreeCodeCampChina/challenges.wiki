@@ -99,7 +99,7 @@
 | 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/sass.json)| | 0% |
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
-| 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react-and-redux.json)| | 0% |
+| 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react-and-redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| | 0% |
 | 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-with-d3.json)| | 0% |
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/json-apis-and-ajax.json)| | 0% |  |  |
