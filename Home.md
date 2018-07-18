@@ -84,12 +84,12 @@
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-flexbox.json)| | 0% |
 | 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-grid.json)|[LynnLian](https://github.com/LynnLian) | 0% |
 | 响应式网页设计|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-projects.json)| | 0% |
-| 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-javascript.json)| [fs523577192](https://github.com/fs523577192)| 5% |
+| 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-javascript.json)| [Wu Yuping](https://github.com/fs523577192)| 5% |
 | 算法和数据结构|[es6](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/es6.json)| | 0% |
 | 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/regular-expressions.json)| | 0% |
 | 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/debugging.json)| | 0% |
 | 算法和数据结构|[初级数据结构](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-data-structures.json)| | 0% |
-| 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [fs523577192](https://github.com/fs523577192)| 27% |
+| 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [Wu Yuping](https://github.com/fs523577192)| 27% |
 | 算法和数据结构|[面向对象编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/object-oriented-programming.json)| | 0% |
 | 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/functional-programming.json)| | 0% |
 | 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| | 0% |
