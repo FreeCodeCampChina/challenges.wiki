@@ -89,7 +89,7 @@
 | 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/regular-expressions.json)| | 0% |
 | 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/debugging.json)| | 0% |
 | 算法和数据结构|[初级数据结构](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-data-structures.json)| | 0% |
-| 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [Wu Yuping](https://github.com/fs523577192)| 27% |
+| 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [Wu Yuping](https://github.com/fs523577192)| 40% |
 | 算法和数据结构|[面向对象编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/object-oriented-programming.json)| | 0% |
 | 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/functional-programming.json)| | 0% |
 | 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| | 0% |
