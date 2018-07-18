@@ -111,7 +111,7 @@
 | 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/helmetjs.json)| | 0% |
 | 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/testing-with-chai.json)| | 0% |
 | 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| | 0% |
-| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json')| | 0% |
+| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)| | 0% |
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/algorithms.json)| [MoverLee](https://github.com/leejay1992) | 0% |
 | 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/data-structures.json)| | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/take-home-projects.json)| | 0% |
