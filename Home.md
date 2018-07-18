@@ -84,7 +84,7 @@
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-flexbox.json)| | 0% |
 | 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-grid.json)| | 0% |
 | 响应式网页设计|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-projects.json)| | 0% |
-| 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-javascript.json)| | 0% |
+| 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-javascript.json)| [fs523577192](https://github.com/fs523577192)| 5% |
 | 算法和数据结构|[es6](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/es6.json)| | 0% |
 | 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/regular-expressions.json)| | 0% |
 | 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/debugging.json)| | 0% |
