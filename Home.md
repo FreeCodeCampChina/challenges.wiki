@@ -98,7 +98,7 @@
 | 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/functional-programming.json)| [gong12339](https://github.com/gong12339)| 0% |
 | 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| [gong12339](https://github.com/gong12339)| 0% |
 | 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)| [gong12339](https://github.com/gong12339) | 0% |
-| 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/bootstrap.json)| [暗释](https://github.com/thewindsword) | 0% |
+| 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/bootstrap.json)| [暗释](https://github.com/thewindsword) | 20% |
 | 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/jquery.json)| [暗释](https://github.com/thewindsword) | 0% |
 | 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/sass.json)| [汤伟](https://github.com/biglemontree) | 0% |
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
