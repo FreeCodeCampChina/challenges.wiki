@@ -113,7 +113,7 @@
 | 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/algorithms.json)| [MoverLee](https://github.com/leejay1992) | 0% |
-| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/data-structures.json)| | 0% |
+| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/data-structures.json)|[thewindsword](https://github.com/thewindsword)  | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/take-home-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/rosetta-code.json)| | 0% |
 | 面试前期准备|[欧拉计划](https://github.com/freecodecampchina/challenges/blob/master/08-coding-interview-prep/project-euler.json)| | 0% |
