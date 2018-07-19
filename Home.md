@@ -116,7 +116,7 @@
 | 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/testing-with-chai.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
 | 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
 | 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
-| 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)| [MoverLee](https://github.com/leejay1992) | 0% |
+| 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)| [Lee李杰](https://github.com/leejay1992) | 0% |
 | 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)| [暗释](https://github.com/thewindsword) | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/rosetta-code.json)| [韩亦乐](https://github.com/hylerrix)| 0% |
