@@ -86,7 +86,7 @@
 | 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[Yexinlei](https://github.com/xinleiye)| 0% |
 | 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.json)|[灿灿](https://github.com/rainpure) | 0% |
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-flexbox.json)|[ssshooter](https://github.com/ssshooter) | 0% |
-| 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-grid.json)|[LynnLian](https://github.com/LynnLian) | 0% |
+| 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-grid.json)|[练智雯](https://github.com/LynnLian) | 0% |
 | 响应式网页设计|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-projects.json)| [XERO75](https://github.com/XERO75) | 0% |
 | 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/basic-javascript.json)| [吴裕平](https://github.com/fs523577192)| 5% |
 | 算法和数据结构|[es6](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/es6.json)| [书香墨剑](https://github.com/demongodYY) | 0% |
@@ -109,14 +109,13 @@
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/json-apis-and-ajax.json)| [XERO75](https://github.com/XERO75) | 0% |  |  |
 | 数据可视化|[实战](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-projects.json)| [魏朝欣](https://github.com/Samhanx) | 0% |
 | API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)| [明明](https://github.com/ifyour)| 0% |
-| API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)| [tangtang](https://github.com/biglemontree)| 0% |
 | API和微服务|[Node 和 Express](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/basic-node-and-express.json)| [明明](https://github.com/ifyour)| 0% |
 | API和微服务|[Mongodb 和 Mongoose](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/mongodb-and-mongoose.json)| [明明](https://github.com/ifyour)| 0% |
 | API和微服务|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/apis-and-microservices-projects.json)| [明明](https://github.com/ifyour)| 0% |
-| 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/helmetjs.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
-| 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/testing-with-chai.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
-| 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
-| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
+| 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/helmetjs.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
+| 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/testing-with-chai.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
+| 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
+| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)| [刘满霆](https://github.com/stanleyyylau) | 0% |
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)| [MoverLee](https://github.com/leejay1992) | 0% |
 | 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)| [暗释](https://github.com/thewindsword) | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
