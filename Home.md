@@ -79,8 +79,8 @@
 | 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/basic-html-and-html5.json)| [huluoyang](https://github.com/huluoyang)| 30% |
 | 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/basic-css.json)| [huluoyang](https://github.com/huluoyang)| 0% |
 | 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/applied-visual-design.json)|[ZhichengChen](https://github.com/ZhichengChen) | 0% |
-| 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/applied-accessibility.json)| | 0% |
-| 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-principles.json)| | 0% |
+| 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/applied-accessibility.json)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
+| 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-principles.json)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-flexbox.json)|[ssshooter](https://github.com/ssshooter) | 0% |
 | 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/css-grid.json)|[LynnLian](https://github.com/LynnLian) | 0% |
 | 响应式网页设计|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/01-responsive-web-design/responsive-web-design-projects.json)| [XERO75](https://github.com/XERO75) | 0% |
