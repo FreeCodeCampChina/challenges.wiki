@@ -96,7 +96,7 @@
 | 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)| [gong12339](https://github.com/gong12339) | 0% |
 | 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/bootstrap.json)| [thewindsword](https://github.com/thewindsword) | 0% |
 | 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/jquery.json)| [thewindsword](https://github.com/thewindsword) | 0% |
-| 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/sass.json)| | 0% |
+| 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/sass.json)| [Samhanx](https://github.com/Samhanx) | 0% |
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react-and-redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
