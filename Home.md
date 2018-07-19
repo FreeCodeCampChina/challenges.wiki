@@ -5,6 +5,8 @@
 
 2、复杂词汇、重点翻译，例如：portfolio、palindrome
 
+3、如果遇到拿捏不准的专业术语，一切以 [MDN](https://developer.mozilla.org/zh-CN/docs/Web) 为准。
+
 3、中文与英文、中文与数字间须用空格隔开（参考[盘古](https://github.com/vinta/pangu.js)）
 
 4、中英文各自选择对应的标点符号（如括号内中英文混用，应用中文括号）
@@ -22,19 +24,21 @@
 如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文（流畅）
 
 ## 翻译流程
-1、fork 
+1、fork （点击右上角 Fork 按钮，Fork 此仓库到你的个人仓库）
 
-2、clone
+2、git clone git@github.com:FreeCodeCampChina/challenges.git
 
-3、translate
+3、translate （花费时间最多的地方）
 
-4、commit
+4、git add .  (添加文件到暂存区) 
 
-5、push
+4、git commit -m 'translate' (提交修改到本地仓库) 
 
-6、pull request
+5、git push (推送本地仓库到远程 GitHub 仓库) 
 
-提示：如果你对翻译流程不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+6、pull request (在自己的GitHub 仓库中新建 Pull Request)
+
+提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
 ## 翻译示例
 1、只翻译 description 和 tests。
@@ -76,8 +80,8 @@
 ## 英雄榜
 | 课程             | 章节          |  翻译        | 进度          |
 | :------------- | :------------- | :------------- | :------------- |
-| 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)| [huluoyang](https://github.com/huluoyang)| 30% |
-| 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)| [huluoyang](https://github.com/huluoyang)| 0% |
+| 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)| [胡落阳](https://github.com/huluoyang)| 30% |
+| 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)| []()| 0% |
 | 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[ZhichengChen](https://github.com/ZhichengChen) | 0% |
 | 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[Yexinlei](https://github.com/xinleiye)| 0% |
 | 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.json)|[rainpure](https://github.com/rainpure) | 0% |
@@ -116,6 +120,6 @@
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)| [MoverLee](https://github.com/leejay1992) | 0% |
 | 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)| [暗释](https://github.com/thewindsword) | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
-| 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/rosetta-code.json)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
-| 面试前期准备|[欧拉计划](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler.json)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
-| 面试前期准备|[欧拉计划指南](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler-guide.md)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
+| 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/rosetta-code.json)| [韩亦乐](https://github.com/hylerrix)| 0% |
+| 面试前期准备|[欧拉计划](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler.json)| [韩亦乐](https://github.com/hylerrix)| 0% |
+| 面试前期准备|[欧拉计划指南](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler-guide.md)| [韩亦乐](https://github.com/hylerrix)| 0% |
