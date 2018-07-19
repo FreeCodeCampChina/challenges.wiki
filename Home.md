@@ -100,7 +100,7 @@
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/react-and-redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
-| 前端库和框架|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| | 0% |
+| 前端库和框架|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/05-apis-and-microservices/managing-packages-with-npm.json)| [Samhanx](https://github.com/Samhanx) | 0% |
 | 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-with-d3.json)|[Mercy811](https://github.com/mercy811) | 0% |
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/json-apis-and-ajax.json)| [XERO75](https://github.com/XERO75) | 0% |  |  |
 | 数据可视化|[实战](https://github.com/freecodecampchina/challenges/blob/master/04-data-visualization/data-visualization-projects.json)| | 0% |
