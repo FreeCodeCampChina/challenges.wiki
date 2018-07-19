@@ -108,7 +108,7 @@
 | 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-with-d3.json)|[叶昕祎](https://github.com/mercy811) | 0% |
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/json-apis-and-ajax.json)| [XERO75](https://github.com/XERO75) | 0% |  |  |
 | 数据可视化|[实战](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-projects.json)| [魏朝欣](https://github.com/Samhanx) | 0% |
-| API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)| [明明](https://github.com/ifyour)| 0% |
+| API和微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)| [明明](https://github.com/ifyour)| 60% |
 | API和微服务|[Node 和 Express](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/basic-node-and-express.json)| [明明](https://github.com/ifyour)| 0% |
 | API和微服务|[Mongodb 和 Mongoose](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/mongodb-and-mongoose.json)| [明明](https://github.com/ifyour)| 0% |
 | API和微服务|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/apis-and-microservices-projects.json)| [明明](https://github.com/ifyour)| 0% |
