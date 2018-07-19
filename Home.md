@@ -91,9 +91,9 @@
 | 算法和数据结构|[初级数据结构](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-data-structures.json)| | 0% |
 | 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [Wu Yuping](https://github.com/fs523577192)| 40% |
 | 算法和数据结构|[面向对象编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/object-oriented-programming.json)| [XiaoLuo01](https://github.com/XiaoLuo01)| 0% |
-| 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/functional-programming.json)| | 0% |
-| 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| | 0% |
-| 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)| | 0% |
+| 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/functional-programming.json)| [gong12339](https://github.com/gong12339)| 0% |
+| 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| [gong12339](https://github.com/gong12339)| 0% |
+| 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)| [gong12339](https://github.com/gong12339) | 0% |
 | 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/bootstrap.json)| [thewindsword](https://github.com/thewindsword) | 0% |
 | 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/jquery.json)| [thewindsword](https://github.com/thewindsword) | 0% |
 | 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/master/03-front-end-libraries/sass.json)| | 0% |
