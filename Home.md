@@ -87,7 +87,7 @@
 | 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-javascript.json)| [Wu Yuping](https://github.com/fs523577192)| 5% |
 | 算法和数据结构|[es6](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/es6.json)| [书香墨剑](https://github.com/demongodYY) | 0% |
 | 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/regular-expressions.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
-| 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/debugging.json)| | 0% |
+| 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/debugging.json)|[Micheal_Y](https://github.com/ivanberry) | 0% |
 | 算法和数据结构|[初级数据结构](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-data-structures.json)| | 0% |
 | 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [Wu Yuping](https://github.com/fs523577192)| 40% |
 | 算法和数据结构|[面向对象编程](https://github.com/freecodecampchina/challenges/blob/master/02-javascript-algorithms-and-data-structures/object-oriented-programming.json)| [XiaoLuo01](https://github.com/XiaoLuo01)| 0% |
