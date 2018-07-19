@@ -94,8 +94,8 @@
 | 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/functional-programming.json)| [gong12339](https://github.com/gong12339)| 0% |
 | 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)| [gong12339](https://github.com/gong12339)| 0% |
 | 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)| [gong12339](https://github.com/gong12339) | 0% |
-| 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/bootstrap.json)| [thewindsword](https://github.com/thewindsword) | 0% |
-| 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/jquery.json)| [thewindsword](https://github.com/thewindsword) | 0% |
+| 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/bootstrap.json)| [暗释](https://github.com/thewindsword) | 0% |
+| 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/jquery.json)| [暗释](https://github.com/thewindsword) | 0% |
 | 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/sass.json)| [Samhanx](https://github.com/Samhanx) | 0% |
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
 | 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
@@ -113,7 +113,7 @@
 | 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)| [MoverLee](https://github.com/leejay1992) | 0% |
-| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)| [thewindsword](https://github.com/thewindsword) | 0% |
+| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)| [暗释](https://github.com/thewindsword) | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)| [stanleyyylau](https://github.com/stanleyyylau) | 0% |
 | 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/rosetta-code.json)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
 | 面试前期准备|[欧拉计划](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler.json)| [韩亦乐(@hylerrix)](https://github.com/hylerrix)| 0% |
