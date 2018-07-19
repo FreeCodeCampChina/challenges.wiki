@@ -90,7 +90,7 @@
 | 响应式网页设计|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-projects.json)| [XERO75](https://github.com/XERO75) | 20% |
 | 算法和数据结构|[js 基础](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/basic-javascript.json)| [伍裕平](https://github.com/fs523577192)| 5% |
 | 算法和数据结构|[es6](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/es6.json)| [书香墨剑](https://github.com/demongodYY) | 4% |
-| 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/regular-expressions.json)| [赵廷瑞](https://github.com/Robin-zero) | 0% |
+| 算法和数据结构|[正则表达式](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/regular-expressions.json)| [赵廷瑞](https://github.com/Robin-zero) | 20% |
 | 算法和数据结构|[调试](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/debugging.json)|[Micheal_Y](https://github.com/ivanberry) | 0% |
 | 算法和数据结构|[初级数据结构](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/basic-data-structures.json)| [YanLIU0822](https://github.com/YanLIU0822)| 0% |
 | 算法和数据结构|[初级算法](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)| [伍裕平](https://github.com/fs523577192)| 40% |
