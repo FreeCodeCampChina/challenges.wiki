@@ -32,11 +32,11 @@
 
 4、git add .  (添加文件到暂存区) 
 
-4、git commit -m 'translate' (提交修改到本地仓库) 
+5、git commit -m 'translate' (提交修改到本地仓库) 
 
-5、git push (推送本地仓库到远程 GitHub 仓库) 
+6、git push (推送本地仓库到远程 GitHub 仓库) 
 
-6、pull request (在自己的GitHub 仓库中 New Pull Request)
+7、pull request (在自己的 GitHub 仓库中 New Pull Request)
 
 提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
@@ -75,9 +75,9 @@
 
 如何领取：点击 [我要上英雄榜](https://github.com/FreeCodeCampChina/challenges/wiki/Home/_edit) ，在 Wiki 中找到英雄榜，按照 MarkDown 的格式签上你的大名。
 
-对比翻译：光看 json 文件很容易眼花，建议对比英文在线课程来翻译，这样会轻松许多，我们都是这么干的。 ^_^
+对比翻译：光看 json 文件很容易眼花，建议对比英文在线课程来翻译，这样会轻松许多。
 
-进度更新：有些章节内容很长，任务分解很重要，坚持每天翻译一部分，Pull request 后记得在英雄榜中更新你的进度。
+进度更新：任务分解很重要，坚持每天翻译一部分，Pull request 后记得在英雄榜中更新你的进度。
 
 ## 英雄榜
 | 课程             | 章节          | 对比         | 翻译        | 进度          |
