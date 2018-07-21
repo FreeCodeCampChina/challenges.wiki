@@ -82,7 +82,7 @@
 ## 英雄榜
 | 课程             | 章节          | 对比         | 翻译        | 进度          |
 | :------------- | :------------- | :------------- |:------------- | :------------- |
-| 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5)|[胡落阳](https://github.com/huluoyang)| 30% |
+| 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5)|[胡落阳](https://github.com/huluoyang)| 40% |
 | 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-css)|[吴泽晴](https://github.com/silentsvv)| 0% |
 | 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)|[ZhichengChen](https://github.com/ZhichengChen) | 0% |
 | 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[Yexinlei](https://github.com/xinleiye)| 0% |
