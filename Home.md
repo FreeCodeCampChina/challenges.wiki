@@ -71,9 +71,9 @@
 ```
 
 ## 翻译手册
-领取前提：请一定先仔细阅读对应章节的 json 文件，根据自己的兴趣和能力决定领取哪个章节。
+领取前提：请先在英雄榜中找到你感兴趣的章节，然后去浏览章节对应的在线课程页面。
 
-领取原则：但为了确保翻译质量和翻译进度，每人最多只能领取2个章节，等翻译完后才能继续领取。
+领取原则：为了保证翻译质量和翻译进度，每人最多只能领取2个章节，等翻译完后才能继续领取。
 
 如何领取：点击 [我要上英雄榜](https://github.com/FreeCodeCampChina/challenges/wiki/Home/_edit) ，在 Wiki 中找到英雄榜，按照 MarkDown 的格式签上你的大名。
 
@@ -86,7 +86,7 @@
 | :------------- | :------------- | :------------- |:------------- | :------------- |
 | 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5)|[胡落阳](https://github.com/huluoyang)| 40% |
 | 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-css)|[吴泽晴](https://github.com/silentsvv)| 5% |
-| 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)|[ZhichengChen](https://github.com/ZhichengChen) | 0% |
+| 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)|[陈志成](https://github.com/ZhichengChen) | 0% |
 | 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[叶新雷](https://github.com/xinleiye)| 0% |
 | 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-principles)|[灿灿](https://github.com/rainpure) | 0% |
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-flexbox.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-flexbox)|[射手](https://github.com/ssshooter) | 0% |
