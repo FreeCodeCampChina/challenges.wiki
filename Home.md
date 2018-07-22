@@ -19,16 +19,16 @@
 
 * 语句通顺、阅读顺畅，例如：
 
-  回文就是一个字符串正反读起来一模一样，如果字符串忽略标点符号、大小写和空格的话（绕口）
+  回文就是一个字符串正反读起来一模一样，如果字符串忽略标点符号、大小写和空格的话。（绕口）
 
-  如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文（流畅）
+  如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文。（流畅）
 
 ## 翻译流程
 * `fork`（点击右上角 Fork 按钮，Fork 此仓库到你的个人仓库）
 
-* `clone`（git clone 你的个人仓库到本地）
+* `clone`（克隆你的个人仓库到本地）
 
-* `git remote add upstream git@github.com:freeCodeCampChina/challenges.git`（关联上游仓库）
+* `git remote add upstream https://github.com/freeCodeCampChina/challenges.git`（关联上游仓库）
 
 * `git pull upstream translate`（更新上游仓库到本地仓库，保持文件一致。）
 
