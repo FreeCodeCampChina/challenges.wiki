@@ -41,9 +41,9 @@
 提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
 ## 翻译示例
-1、只翻译 description 和 tests。
+1、翻译内容：description、tests 和 files 中的注释部分。
 
-2、title 和 files 中的注释部分无需翻译。
+2、注意：name 和 title 部分不要翻译。
 ```
 "title": "Say Hello to HTML Elements",
 "description": [
@@ -71,7 +71,9 @@
 ```
 
 ## 翻译手册
-领取原则：请先仔细阅读对应章节的 json 文件，根据自己的兴趣和能力酌情领取。
+领取前提：请一定先仔细阅读对应章节的 json 文件，根据自己的兴趣和能力决定领取哪个章节。
+
+领取原则：但为了确保翻译质量和翻译进度，每人最多只能领取2个章节，等翻译完后才能继续领取。
 
 如何领取：点击 [我要上英雄榜](https://github.com/FreeCodeCampChina/challenges/wiki/Home/_edit) ，在 Wiki 中找到英雄榜，按照 MarkDown 的格式签上你的大名。
 
@@ -85,7 +87,7 @@
 | 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5)|[胡落阳](https://github.com/huluoyang)| 40% |
 | 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-css)|[吴泽晴](https://github.com/silentsvv)| 5% |
 | 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)|[ZhichengChen](https://github.com/ZhichengChen) | 0% |
-| 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[Yexinlei](https://github.com/xinleiye)| 0% |
+| 响应式网页设计|[辅助功能](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[叶新雷](https://github.com/xinleiye)| 0% |
 | 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-principles)|[灿灿](https://github.com/rainpure) | 0% |
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-flexbox.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-flexbox)|[射手](https://github.com/ssshooter) | 0% |
 | 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-grid.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-grid)|[练智雯](https://github.com/LynnLian) | 10% |
@@ -98,14 +100,14 @@
 | 算法和数据结构|[算法基础](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/basic-algorithm-scripting.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/basic-algorithm-scripting)|[伍裕平](https://github.com/fs523577192)| 100% |
 | 算法和数据结构|[面向对象编程](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/object-oriented-programming.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object)|[傅小罗](https://github.com/XiaoLuo01)| 0% |
 | 算法和数据结构|[函数式编程](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/functional-programming.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/functional-programming)|[gong12339](https://github.com/gong12339)| 0% |
-| 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/intermediate-algorithm-scripting)|[gong12339](https://github.com/gong12339)| 0% |
-| 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects)|[gong12339](https://github.com/gong12339) | 0% |
+| 算法和数据结构|[中级算法](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/intermediate-algorithm-scripting.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/intermediate-algorithm-scripting)| | 0% |
+| 算法和数据结构|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/02-javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects.json)|[在线课程](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/javascript-algorithms-and-data-structures-projects)| | 0% |
 | 前端库和框架|[Bootstrap](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/bootstrap.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/bootstrap)|[暗释](https://github.com/thewindsword) | 20% |
 | 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/jquery.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/jquery)|[暗释](https://github.com/thewindsword) | 0% |
 | 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/sass.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/sass)|[汤伟](https://github.com/biglemontree) | 0% |
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/react)|[赵廷瑞](https://github.com/Robin-zero) | 0% |
-| 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/redux)|[赵廷瑞](https://github.com/Robin-zero) | 0% |
-| 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react-and-redux.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/react-and-redux)|[赵廷瑞](https://github.com/Robin-zero) | 0% |
+| 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/redux)| | 0% |
+| 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react-and-redux.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/react-and-redux)| | 0% |
 | 前端库和框架|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/front-end-libraries-projects)|[魏朝欣](https://github.com/Samhanx) | 0% |
 | 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-with-d3.json)|[在线课程](https://learn.freecodecamp.org/data-visualization/data-visualization-with-d3)|[叶昕祎](https://github.com/mercy811) | 0% |
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/json-apis-and-ajax.json)|[在线课程](https://learn.freecodecamp.org/data-visualization/json-apis-and-ajax)|[XERO75](https://github.com/XERO75) | 0% |  |  |
@@ -116,11 +118,11 @@
 | API和微服务|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/apis-and-microservices-projects.json)|[在线课程](https://learn.freecodecamp.org/apis-and-microservices/apis-and-microservices-projects)|[姜姜](https://github.com/jiangyuzhen)| 0% |
 | 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/helmetjs.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-with-helmetjs)|[刘满霆](https://github.com/stanleyyylau) | 0% |
 | 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/testing-with-chai.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/quality-assurance-and-testing-with-chai)|[刘满霆](https://github.com/stanleyyylau) | 0% |
-| 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/advanced-node-and-express)|[刘满霆](https://github.com/stanleyyylau) | 0% |
-| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-and-quality-assurance-projects)|[刘满霆](https://github.com/stanleyyylau) | 0% |
+| 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/advanced-node-and-express)| | 0% |
+| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-and-quality-assurance-projects)| | 0% |
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/algorithms)|[Lee李杰](https://github.com/leejay1992) | 0% |
-| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/data-structures)|[暗释](https://github.com/thewindsword) | 0% |
-| 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/take-home-projects)|[刘满霆](https://github.com/stanleyyylau) | 0% |
-| 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/rosetta-code.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/rosetta-code)|[韩亦乐](https://github.com/hylerrix)| 0% |
+| 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/data-structures)|  | 0% |
+| 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/take-home-projects)|  | 0% |
+| 面试前期准备|[罗塞塔](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/rosetta-code.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/rosetta-code)| | 0% |
 | 面试前期准备|[欧拉计划](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/project-euler)|[韩亦乐](https://github.com/hylerrix)| 0% |
 | 面试前期准备|[欧拉计划指南](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/project-euler-guide.md)||[韩亦乐](https://github.com/hylerrix)| 0% |
