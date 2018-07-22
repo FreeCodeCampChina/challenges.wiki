@@ -28,7 +28,7 @@
 
 2、`clone`（ git clone 你的个人仓库到本地）
 
-3、`git add upstream git@github.com:freeCodeCampChina/challenges.git` （关联上游仓库）
+3、`git remote add upstream git@github.com:freeCodeCampChina/challenges.git` （关联上游仓库）
 
 4、`git pull upstream translate` （更新上游仓库到本地仓库，保持文件一致。）
 
