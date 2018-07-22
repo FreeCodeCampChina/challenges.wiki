@@ -26,21 +26,21 @@
 ## 翻译流程
 * `fork`（点击右上角 Fork 按钮，Fork 此仓库到你的个人仓库）
 
-* `clone`（ git clone 你的个人仓库到本地）
+* `clone`（git clone 你的个人仓库到本地）
 
-* `git remote add upstream git@github.com:freeCodeCampChina/challenges.git` （关联上游仓库）
+* `git remote add upstream git@github.com:freeCodeCampChina/challenges.git`（关联上游仓库）
 
-* `git pull upstream translate` （更新上游仓库到本地仓库，保持文件一致。）
+* `git pull upstream translate`（更新上游仓库到本地仓库，保持文件一致。）
 
-* `translate` （本地花费时间最多的地方）
+* `translate`（本地花费时间最多的地方）
 
-* `git add .`  (添加文件到暂存区) 
+* `git add .`（添加文件到暂存区）
 
-* `git commit -m 'translate'` (提交修改到本地仓库) 
+* `git commit -m 'translate'`（提交修改到本地仓库）
 
-* `git push` (推送本地仓库到远程 GitHub 仓库) 
+* `git push`（推送本地仓库到远程 GitHub 仓库）
 
-* `pull request` (在自己的 GitHub 仓库中 New Pull Request)
+* `pull request`（在自己的 GitHub 仓库中 New Pull Request）
 
   提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
