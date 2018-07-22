@@ -41,31 +41,28 @@
 提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
 ## 翻译示例
-1、翻译内容：description、tests 和 files 中的注释部分。
+1、description、tests 和 contents 中的注释部分必须翻译。
 
-2、注意：name 和 title 部分不要翻译。
+2、每个章节对应的 md 文档必须翻译。
+
+3、name 和 title 部分不要翻译。
 ```
-"title": "Say Hello to HTML Elements",
 "description": [
-  "欢迎来到 FreeCodeCamp 的第一个编码挑战: HTML",
-  "整个课程的设计围绕两个原则：所见即所得、循序渐进。",
-  "界面简洁直观，左边是课程区、中间是编辑区和控制台、右边是显示区。",
-  "HTML是英文Hyper Text Markup Language(超文本标记语言)的缩写。",
-  "你看到<code>&#60;h1&#62;Hello&#60;/h1&#62;</code>了吗? ",
-  "<code>h1</code>就是一个HTML<code>元素</code>，<code>h1</code>是<code>header1</code>的简写，意思是一级标题。",
-  "大部分元素都有一个<code>开始标记</code>和一个<code>结束标记</code>。",
+  "欢迎来到 freeCodeCamp 的 HTML 编码挑战，这些挑战将会帮助你逐步掌握 Web 开发。",
+  "HTML 是英文 Hyper Text Markup Language（超文本标记语言）的缩写。首先，使用 HTML 来制作一个简单的网页，你可以直接在本网页内置的代码编辑器中编辑代码。"
+  "你看到代码编辑器中的 <code>&#60;h1&#62;Hello&#60;/h1&#62;</code> 了吗? 那就是一个 HTML 标签。",
+  "大部分 HTML 标签都有一个 <code>开始标记</code> 和一个 <code>结束标记</code>。",
   "开始标记像这样：<code>&#60;h1&#62;</code>",
   "结束标记像这样：<code>&#60;/h1&#62;</code>",
-  "开始标记和结束标记的唯一区别就是结束标记多了一个<code>/</code>。",
-  "每个挑战都有测试，当你写完代码后可以点击<code>Run tests</code>，如果代码通过测试，将会弹出成功窗口，你就可以提交你的代码并顺利进入下一个挑战。",
-  "如果你点击<code>Run tests</code>后没反应，说明测试没通过，用鼠标拖动课程区的滚动条到最下面，可以看到你没有通过测试的详细原因。",
+  "开始标记和结束标记的唯一区别就是结束标记多了一个 <code>/</code>。",
+  "每个挑战都有测试，任何时候点击<strong>运行测试</strong>按钮就可以运行测试。如果代码通过测试，将会弹出一个窗口，你就可以提交你的代码并顺利进入下一个挑战。",
   "<hr>",
-  "任务：请更改<code>h1</code>标签中的Hello为Hello World，然后点击<code>Run tests</code>。"
+  "请把 <code>h1</code> 标签的内容改为：<code>Hello World</code>。"
 ],
 "tests": [
   {
-    "text": "你的 <code>h1</code> 元素应该包含文本 \"Hello World\".",
-    "testString": "assert.isTrue((/hello(\\s)+world/gi).test($('h1').text()), '你的 <code>h1</code> 元素应该包含文本 \"Hello World\".');"
+    "text": "<code>h1</code> 标签的内容应该为：<code>Hello World</code>。",
+    "testString": "assert.isTrue((/hello(\\s)+world/gi).test($('h1').text()), '<code>h1</code> 标签的内容应该为：<code>Hello World</code>。');"
   }
 ]
 ```
@@ -87,7 +84,7 @@
 | 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5)|[胡落阳](https://github.com/huluoyang)| 40% |
 | 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-css)|[吴泽晴](https://github.com/silentsvv)| 5% |
 | 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)|[陈志成](https://github.com/ZhichengChen) | 0% |
-| 响应式网页设计|[无障碍设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[叶新雷](https://github.com/xinleiye)| 5% |
+| 响应式网页设计|[无障碍应用](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[叶新雷](https://github.com/xinleiye)| 5% |
 | 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-principles)|[灿灿](https://github.com/rainpure) | 100% |
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-flexbox.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-flexbox)|[射手](https://github.com/ssshooter) | 0% |
 | 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-grid.json)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-grid)|[练智雯](https://github.com/LynnLian) | 10% |
@@ -113,13 +110,13 @@
 | 数据可视化|[Ajax](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/json-apis-and-ajax.json)|[在线课程](https://learn.freecodecamp.org/data-visualization/json-apis-and-ajax)|[赖绍良](https://github.com/XERO75) | 0% |  |  |
 | 数据可视化|[实战](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-projects.json)|[在线课程](https://learn.freecodecamp.org/data-visualization/data-visualization-projects)|[魏朝欣](https://github.com/Samhanx) | 0% |
 | API 和 微服务|[NPM](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)|[在线课程](https://learn.freecodecamp.org/apis-and-microservices/managing-packages-with-npm)|[明明](https://github.com/ifyour)| 80% |
-| API 和 微服务|[Node 和 Express](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/basic-node-and-express.json)|[在线课程](https://learn.freecodecamp.org/apis-and-microservices/basic-node-and-express)|[明明](https://github.com/ifyour)| 0% |
+| API 和 微服务|[Node 和 Express 基础](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/basic-node-and-express.json)|[在线课程](https://learn.freecodecamp.org/apis-and-microservices/basic-node-and-express)|[明明](https://github.com/ifyour)| 0% |
 | API 和 微服务|[Mongodb 和 Mongoose](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/mongodb-and-mongoose.json)|[在线课程](https://learn.freecodecamp.org/apis-and-microservices/mongodb-and-mongoose)|[姜姜](https://github.com/jiangyuzhen)| 0% |
 | API 和 微服务|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/apis-and-microservices-projects.json)|[在线课程](https://learn.freecodecamp.org/apis-and-microservices/apis-and-microservices-projects)|[姜姜](https://github.com/jiangyuzhen)| 0% |
-| 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/helmetjs.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-with-helmetjs)|[刘满霆](https://github.com/stanleyyylau) | 10% |
-| 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/testing-with-chai.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/quality-assurance-and-testing-with-chai)|[刘满霆](https://github.com/stanleyyylau) | 0% |
-| 信息安全和质量保证|[高级工具](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-express-tools.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/advanced-node-and-express)| | 0% |
-| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-information-security-projects.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-and-quality-assurance-projects)| | 0% |
+| 信息安全和质量保证|[Helmet](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/information-security-with-helmetjs.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-with-helmetjs)|[刘满霆](https://github.com/stanleyyylau) | 10% |
+| 信息安全和质量保证|[Chai](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/quality-assurance-and-testing-with-chai.json.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/quality-assurance-and-testing-with-chai)|[刘满霆](https://github.com/stanleyyylau) | 0% |
+| 信息安全和质量保证|[Node 和 Express 高级](https://github.com/freecodecampchina/challenges/blob/06-information-security-and-quality-assurance/advanced-node-and-express.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/advanced-node-and-express)| | 0% |
+| 信息安全和质量保证|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/06-information-security-and-quality-assurance/information-security-and-quality-assurance-projects.json)|[在线课程](https://learn.freecodecamp.org/information-security-and-quality-assurance/information-security-and-quality-assurance-projects)| | 0% |
 | 面试前期准备|[算法](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/algorithms.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/algorithms)|[Lee李杰](https://github.com/leejay1992) | 5% |
 | 面试前期准备|[数据结构](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/data-structures.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/data-structures)|  | 0% |
 | 面试前期准备|[私人项目](https://github.com/freecodecampchina/challenges/blob/translate/08-coding-interview-prep/take-home-projects.json)|[在线课程](https://learn.freecodecamp.org/coding-interview-prep/take-home-projects)|  | 0% |
