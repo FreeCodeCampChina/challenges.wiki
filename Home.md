@@ -1,55 +1,55 @@
 欢迎参与翻译志愿者计划，一边学编程、一边练英文、还能帮到人、何乐而不为。
 
 ## 翻译规范：
-1、简单词汇、原样输出，例如：freecodecamp、web、true、false
+* 简单词汇、原样输出，例如：freecodecamp、web、true、false
 
-2、复杂词汇、重点翻译，例如：portfolio、palindrome
+* 复杂词汇、重点翻译，例如：portfolio、palindrome
 
-3、如果遇到拿捏不准的专业术语，一切以 [MDN](https://developer.mozilla.org/zh-CN/docs/Web) 为准。
+* 如果遇到拿捏不准的专业术语，一切以 [MDN](https://developer.mozilla.org/zh-CN/docs/Web) 为准。
 
-4、中文与英文、中文与数字间须用空格隔开（参考[盘古](https://github.com/vinta/pangu.js)）
+* 中文与英文、中文与数字间须用空格隔开（参考[盘古](https://github.com/vinta/pangu.js)）
 
-5、中英文各自选择对应的标点符号（如括号内中英文混用，应用中文括号）
+* 中英文各自选择对应的标点符号（如括号内中英文混用，应用中文括号）
 
-6、简洁短小、避免冗长，例如：
+* 简洁短小、避免冗长，例如：
 
-我们的算法挑战将会教会你用程序员的方式去思考问题（冗长）
+  我们的算法挑战将会教会你用程序员的方式去思考问题（冗长）
 
-我们的算法挑战教你用程序员的思维去思考问题（简洁）
+  我们的算法挑战教你用程序员的思维去思考问题（简洁）
 
-6、语句通顺、阅读顺畅，例如：
+* 语句通顺、阅读顺畅，例如：
 
-回文就是一个字符串正反读起来一模一样，如果字符串忽略标点符号、大小写和空格的话（绕口）
+  回文就是一个字符串正反读起来一模一样，如果字符串忽略标点符号、大小写和空格的话（绕口）
 
-如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文（流畅）
+  如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文（流畅）
 
 ## 翻译流程
-1、`fork`（点击右上角 Fork 按钮，Fork 此仓库到你的个人仓库）
+* `fork`（点击右上角 Fork 按钮，Fork 此仓库到你的个人仓库）
 
-2、`clone`（ git clone 你的个人仓库到本地）
+* `clone`（ git clone 你的个人仓库到本地）
 
-3、`git remote add upstream git@github.com:freeCodeCampChina/challenges.git` （关联上游仓库）
+* `git remote add upstream git@github.com:freeCodeCampChina/challenges.git` （关联上游仓库）
 
-4、`git pull upstream translate` （更新上游仓库到本地仓库，保持文件一致。）
+* `git pull upstream translate` （更新上游仓库到本地仓库，保持文件一致。）
 
-3、`translate` （本地花费时间最多的地方）
+* `translate` （本地花费时间最多的地方）
 
-5、`git add .`  (添加文件到暂存区) 
+* `git add .`  (添加文件到暂存区) 
 
-6、`git commit -m 'translate'` (提交修改到本地仓库) 
+* `git commit -m 'translate'` (提交修改到本地仓库) 
 
-7、`git push` (推送本地仓库到远程 GitHub 仓库) 
+* `git push` (推送本地仓库到远程 GitHub 仓库) 
 
-8、`pull request` (在自己的 GitHub 仓库中 New Pull Request)
+* `pull request` (在自己的 GitHub 仓库中 New Pull Request)
 
-提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+  提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
 ## 翻译示例
-1、description、tests 和 contents 中的注释部分必须翻译。
+* description、tests 和 contents 中的注释部分必须翻译。
 
-2、每个章节对应的文档部分必须翻译。
+* 每个章节对应的文档部分必须翻译。
 
-3、name 和 title 部分不要翻译。
+* name 和 title 部分不要翻译。
 ```
 "description": [
   "欢迎来到 freeCodeCamp 的 HTML 编码挑战，这些挑战将会帮助你逐步掌握 Web 开发。",
@@ -88,7 +88,7 @@
 | 响应式网页设计|[HTML 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.json)| [文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-html-and-html5.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-html-and-html5)|[胡落阳](https://github.com/huluoyang)| 40% |
 | 响应式网页设计|[CSS 基础](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/basic-css.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/basic-css)|[吴泽晴](https://github.com/silentsvv)| 5% |
 | 响应式网页设计|[视觉设计](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-visual-design.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)|[陈志成](https://github.com/ZhichengChen) | 0% |
-| 响应式网页设计|[无障碍应用](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[叶新雷](https://github.com/xinleiye)| 5% |
+| 响应式网页设计|[应用无障碍](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/applied-accessibility.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility)|[叶新雷](https://github.com/xinleiye)| 5% |
 | 响应式网页设计|[设计原则](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/responsive-web-design-principles.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-principles)|[灿灿](https://github.com/rainpure) | 100% |
 | 响应式网页设计|[弹性盒子](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-flexbox.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-flexbox.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-flexbox)|[射手](https://github.com/ssshooter) | 0% |
 | 响应式网页设计|[网格](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-grid.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/01-responsive-web-design/css-grid.md)|[在线课程](https://learn.freecodecamp.org/responsive-web-design/css-grid)|[练智雯](https://github.com/LynnLian) | 10% |
