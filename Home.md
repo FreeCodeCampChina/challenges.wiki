@@ -34,13 +34,13 @@
 
 3、`translate` （本地花费时间最多的地方）
 
-4、`git add .`  (添加文件到暂存区) 
+5、`git add .`  (添加文件到暂存区) 
 
-5、`git commit -m 'translate'` (提交修改到本地仓库) 
+6、`git commit -m 'translate'` (提交修改到本地仓库) 
 
-6、`git push` (推送本地仓库到远程 GitHub 仓库) 
+7、`git push` (推送本地仓库到远程 GitHub 仓库) 
 
-7、`pull request` (在自己的 GitHub 仓库中 New Pull Request)
+8、`pull request` (在自己的 GitHub 仓库中 New Pull Request)
 
 提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
