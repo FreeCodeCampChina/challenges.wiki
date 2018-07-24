@@ -30,7 +30,7 @@
 
 * `git remote add upstream https://github.com/freeCodeCampChina/challenges.git`（关联上游仓库）
 
-* `git pull upstream translate`（拉取上游仓库到本地仓库，保持文件一致。）
+* `git pull --rebase upstream translate`（拉取上游仓库到本地仓库，保持文件一致。）
 
 * `translate`（本地花费时间最多的地方）
 
