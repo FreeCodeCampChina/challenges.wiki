@@ -76,7 +76,7 @@
 
 领取原则：为了保证翻译质量和翻译进度，每人最多只能领取2个章节，等翻译完后才能继续领取。
 
-如何领取：点击 [我要上英雄榜](https://github.com/FreeCodeCampChina/challenges/wiki/Home/_edit) ，在 Wiki 中找到英雄榜，按照 MarkDown 的格式签上你的大名。
+如何领取：添加我的微信号：huluoyang001，被审核后才可以领取任务。
 
 对比翻译：光看 json 文件很容易眼花，建议对比英文在线课程来翻译，这样会轻松许多。
 
@@ -107,7 +107,7 @@
 | 前端库和框架|[jQuery](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/jquery.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/jquery.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/jquery)|[暗释](https://github.com/thewindsword) | 0/18 |
 | 前端库和框架|[Sass](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/sass.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/sass.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/sass)|[汤伟](https://github.com/biglemontree) | 0/9 |
 | 前端库和框架|[React](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/react)|[赵廷瑞](https://github.com/Robin-zero) | 0/48 |
-| 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/redux)|[董凯旋](https://github.com/sameer1994kiki) | 0/17 |
+| 前端库和框架|[Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/redux.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/redux)| | 0/17 |
 | 前端库和框架|[React 和 Redux](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react-and-redux.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/03-front-end-libraries/react-and-redux.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/react-and-redux)|[崔苹苹](https://github.com/Hectlles) | 0/10 |
 | 前端库和框架|[项目实战](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/05-apis-and-microservices/managing-packages-with-npm.md)|[在线课程](https://learn.freecodecamp.org/front-end-libraries/front-end-libraries-projects)|[魏朝欣](https://github.com/Samhanx) | 0/5 |
 | 数据可视化|[D3](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-with-d3.json)|[文档](https://github.com/freecodecampchina/challenges/blob/translate/04-data-visualization/data-visualization-with-d3.md)|[在线课程](https://learn.freecodecamp.org/data-visualization/data-visualization-with-d3)|[叶昕祎](https://github.com/mercy811) | 0/29 |
