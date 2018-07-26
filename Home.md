@@ -42,7 +42,7 @@
 
 * `pull request`（在自己的 GitHub 仓库中 New Pull Request）
 
-  提示：如果你对上面的流程仍旧不熟悉，请先熟悉 Git，详情请传送：[廖雪峰 Git 教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+  提示：如果你对上面的流程仍旧不熟悉，请传送：[星星指南](https://github.com/FreeCodeCampChina/challenges/blob/translate/CONTRIBUTING.md)
 
 ## 翻译示例
 * description、tests 和 contents 中的注释部分必须翻译。
