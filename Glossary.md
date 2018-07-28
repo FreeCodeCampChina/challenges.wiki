@@ -38,6 +38,8 @@
 
 # 常见句子翻译
 | 原文 | 推荐译文 | 不推荐译文 | 注释 |
-|:---:|:-------:|:----------|:----|
+|:----|:--------|:----------|:----|
 |add your code below (above) this line|请在本行以下（上）添加你的代码|||
+|enter your code below (above) this line |请在本行以下（上）添加你的代码|||
 |modify the code below (above) this line|请修改本行以下（上）的代码|||
+|change the code (above) below this line|请修改本行以下（上）的代码|||
