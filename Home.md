@@ -1,6 +1,14 @@
-欢迎参与翻译志愿者计划，一边学编程、一边练英文、还能帮到人、何乐而不为。
+Challenges 不仅仅是这个仓库的名字，更是这个仓库的意义所在。
 
-## 开始之前：
+翻译对于每个参与者都是一次人生挑战。
+
+它挑战的是你在面对艰巨任务面前，是否还能冷静分析，具备任务分解的能力。
+
+它挑战的是你如何征服人性的惰性，长期保持单一的输出，拥有水滴石穿的耐力。
+
+它最挑战的是你如何能跳出自己的视野局限，站在他人的角度来思考：怎样的翻译对读者更友好。
+
+## 开始之前
 * 通读 [MDN 翻译术语表和翻译规范](https://developer.mozilla.org/zh-CN/docs/Glossary_of_translation)
 * 细读 [Style Guide](https://github.com/FreeCodeCampChina/challenges/blob/translate/style-guide.md)
 
