@@ -10,8 +10,6 @@
 早在1791年，苏格兰法学家 亚历山大·弗雷泽·泰特勒（Alexander Fraser Tytler）出版了《翻译原理论》。
 
 ## 翻译届前辈
-早在1791年，法学家 亚历山大·弗雷泽·泰特勒（Alexander Fraser Tytler）出版了《翻译原理论》，
-
 其中的三条翻译通律（the Three General Laws of Translation）对后世影响深远。
 
 这其中，就包括中国近代启蒙思想家、翻译家——严复。
