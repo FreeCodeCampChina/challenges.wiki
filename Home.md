@@ -1,27 +1,8 @@
 欢迎参与翻译志愿者计划，一边学编程、一边练英文、还能帮到人、何乐而不为。
 
-## 翻译规范：
-* 简单词汇、原样输出，例如：freecodecamp、web、true、false
-
-* 复杂词汇、重点翻译，例如：portfolio、palindrome
-
-* 如果遇到拿捏不准的专业术语，一切以 [MDN](https://developer.mozilla.org/zh-CN/docs/Web) 为准。
-
-* 中文与英文、中文与数字间须用空格隔开（参考[盘古之白](https://github.com/vinta/pangu.js)）
-
-* 中英文各自选择对应的标点符号（如括号内中英文混用，应用中文括号）
-
-* 简洁短小、避免冗长，例如：
-
-  ~~我们的算法挑战将会教会你用程序员的方式去思考问题~~
-
-  我们的算法挑战教你用程序员的思维去思考问题
-
-* 语句通顺、阅读顺畅，例如：
-
-  ~~回文就是一个字符串正反读起来一模一样，如果字符串忽略标点符号、大小写和空格的话。~~
-
-  如果一个字符串忽略标点符号、大小写和空格，正反读起来一模一样，那么它就是回文。
+## 开始之前：
+* 通读 [MDN 翻译术语表和翻译规范](https://developer.mozilla.org/zh-CN/docs/Glossary_of_translation)
+* 细读 [Style Guide](https://github.com/FreeCodeCampChina/challenges/blob/translate/style-guide.md)
 
 ## 翻译流程
 * `fork`（点击右上角 Fork 按钮，Fork 此仓库到你的个人仓库）
