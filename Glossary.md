@@ -16,13 +16,14 @@
 |H|
 |I|
 ||items|项|||
-||Introduction|简介|||
+||introduction|简介|||
 |J|
 |K|
 |L|
 ||lines|线|||
 |M|
 |N|
+||Note|注意|||
 |O|
 |P|
 |Q|
