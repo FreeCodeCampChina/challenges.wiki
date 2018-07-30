@@ -19,7 +19,9 @@ Challenges 不仅仅是这个仓库的名字，更是这个仓库的意义所在
 
 * `cd challenges`（进入 challenges 目录）
 
-* ` git checkout -b  your_new_branch`（创建一个新分支）
+* ` git branch your_new_branch`（基于默认的 translate 主分支创建一个新分支）
+
+* ` git checkout your_new_branch`（切换到新分支）
 
 * `translate`（本地花费时间最多的地方）
 
