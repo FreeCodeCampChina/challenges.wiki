@@ -17,9 +17,9 @@ Challenges 不仅仅是这个仓库的名字，更是这个仓库的意义所在
 
 * `clone`（克隆你的个人仓库到本地）
 
-* `git remote add upstream https://github.com/freeCodeCampChina/challenges.git`（关联上游仓库）
+* `cd challenges`（进入 challenges 目录）
 
-* `git pull --rebase upstream translate`（拉取上游仓库到本地仓库，保持文件一致。）
+* ` git checkout -b  your_new_branch`（创建一个新分支）
 
 * `translate`（本地花费时间最多的地方）
 
@@ -27,7 +27,7 @@ Challenges 不仅仅是这个仓库的名字，更是这个仓库的意义所在
 
 * `git commit -m 'translate'`（提交修改到本地仓库）
 
-* `git push`（推送本地仓库到远程 GitHub 仓库）
+* `git push`（推送本地仓库到 GitHub 仓库）
 
 * `pull request`（在自己的 GitHub 仓库中 New Pull Request）
 
